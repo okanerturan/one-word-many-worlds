@@ -1,0 +1,55 @@
+{
+  "heilbronn_triangle_n11": 0.0365298898796707,
+  "heilbronn_convex_n13": {
+    "float": 0.030937207921620784,
+    "num": "88392022633202237162375827770062",
+    "den": "2857142857142857150643985675801195"
+  },
+  "heilbronn_convex_n14": {
+    "float": 0.027835580517553703,
+    "num": "139177902587768498285926564916153",
+    "den": "4999999999999999558002270293063221"
+  },
+  "heilbronn_convex_n15": {
+    "float": 0.024564055613230863,
+    "num": "491281112264617293410075434752566",
+    "den": "20000000000000000968435217737256913"
+  },
+  "heilbronn_convex_n16": {
+    "float": 0.022272877128981235,
+    "num": "222728771289812332533900239933491",
+    "den": "9999999999999998908205825990834763"
+  },
+  "erdos36_exact": {
+    "N": 512,
+    "Q": 1000000,
+    "exact_num": "195023866606370",
+    "exact_den": "512000000000000",
+    "bound": 0.3809059894655664,
+    "beats_alphaevolve_0.380924": true
+  },
+  "autocorr_c1_exact": {
+    "N": 16384,
+    "bound": 1.5119681445488031,
+    "source": "c1_lbfgs_cert.json"
+  },
+  "autocorr_c2": {
+    "N": 262144,
+    "lower_bound": 0.9397523664271297
+  },
+  "g2_14d_sandwich": {
+    "koszul_lower_bound_F_p": 25,
+    "real_upper_bound": 70,
+    "naive_rank": 168,
+    "chevalley_rank": 84,
+    "kantorovich_h": 8.802722148196865e-07,
+    "rank_J": 2744,
+    "f_inf": 4.596323321948148e-14
+  },
+  "albert_j3o_27d": {
+    "koszul_lower_bound_F_p": 48,
+    "exact_symbolic_symmetric_waring_ub": 131,
+    "full_19683_err": 2.3314683517128287e-15,
+    "direct_mul_err": 1.608904318091317e-14
+  }
+}

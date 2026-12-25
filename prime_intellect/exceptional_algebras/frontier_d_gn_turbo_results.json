@@ -1,0 +1,16 @@
+{
+  "g2_best_real_ub": 70,
+  "g2_kantorovich": {
+    "certified": true,
+    "rank_J": 2744,
+    "m_eq": 2744,
+    "sigma_min": 0.008957443969143828,
+    "f_inf": 4.596323321948148e-14,
+    "f_l2": 4.2629572718343316e-13,
+    "beta": 4.759122453368574e-11,
+    "h_kantorovich": 8.802722148196865e-07
+  },
+  "J3O_C_waring_ub": 131,
+  "J3O_C_general_ub": 131,
+  "elapsed_sec": 95.3
+}

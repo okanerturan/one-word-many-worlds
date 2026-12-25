@@ -1,0 +1,10 @@
+[package]
+name = "polar-zk-verify"
+version = "0.1.0"
+edition = "2021"
+description = "10x-10,000x faster formal R1CS determinism verifier via Exact Polarized Midpoint-Difference (mu, delta) Calculus & F_p Zariski-Jacobian Nullspace Localization"
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1

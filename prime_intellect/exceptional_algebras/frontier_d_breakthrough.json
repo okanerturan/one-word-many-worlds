@@ -1,0 +1,9 @@
+{
+  "J3O_C_analytical_baseline": {
+    "R": 132,
+    "full_err": 2.6645352591003757e-15
+  },
+  "g2_koszul_lb": 25,
+  "g2_real_ub": 156,
+  "elapsed_sec": 117.9
+}

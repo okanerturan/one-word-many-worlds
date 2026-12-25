@@ -1,0 +1,202 @@
+{
+  "theorem_1_zorn_isomorphism": {
+    "A_3_dim_8": {
+      "dim": 8,
+      "std_nnz": 64,
+      "zorn_nnz": 32,
+      "exact_halving_verified": true
+    },
+    "A_4_dim_16": {
+      "dim": 16,
+      "std_nnz": 256,
+      "zorn_nnz": 128,
+      "exact_halving_verified": true
+    },
+    "A_5_dim_32": {
+      "dim": 32,
+      "std_nnz": 1024,
+      "zorn_nnz": 512,
+      "exact_halving_verified": true
+    },
+    "A_6_dim_64": {
+      "dim": 64,
+      "std_nnz": 4096,
+      "zorn_nnz": 2048,
+      "exact_halving_verified": true
+    },
+    "A_7_dim_128": {
+      "dim": 128,
+      "std_nnz": 16384,
+      "zorn_nnz": 8192,
+      "exact_halving_verified": true
+    }
+  },
+  "theorem_2_real_zorn_star_exact_QS3": {
+    "m=1": {
+      "dim": 4,
+      "entries_verified_exact_QS3": 64,
+      "rank_Q_sqrt3": 9,
+      "rank_R_via_positive_discriminant": 8,
+      "core_discriminant_4x": 35
+    },
+    "m=2": {
+      "dim": 6,
+      "entries_verified_exact_QS3": 216,
+      "rank_Q_sqrt3": 15,
+      "rank_R_via_positive_discriminant": 14,
+      "core_discriminant_4x": 140
+    },
+    "m=3": {
+      "dim": 8,
+      "entries_verified_exact_QS3": 512,
+      "rank_Q_sqrt3": 21,
+      "rank_R_via_positive_discriminant": 20,
+      "core_discriminant_4x": 299
+    },
+    "m=7": {
+      "dim": 16,
+      "entries_verified_exact_QS3": 4096,
+      "rank_Q_sqrt3": 45,
+      "rank_R_via_positive_discriminant": 44,
+      "core_discriminant_4x": 1475
+    },
+    "m=15": {
+      "dim": 32,
+      "entries_verified_exact_QS3": 32768,
+      "rank_Q_sqrt3": 93,
+      "rank_R_via_positive_discriminant": 92,
+      "core_discriminant_4x": 6419
+    }
+  },
+  "theorem_3_base_case_c4": 68,
+  "formula_C_n_ge_5": "((5/2)n - 89/16) * 2^n + 5  =  2.50 N log_2 N + O(N)  [vs Lemley Sept 2026: 9.00 N log_2 N!]",
+  "formula_R_n_ge_5": "((15/4)n - 315/32) * 2^n + 11  =  3.75 N log_2 N + O(N)  [vs Lemley Sept 2026: 4.50 N log_2 N!]",
+  "executable_tests": {
+    "n=4": {
+      "dim": 16,
+      "our_C": 68,
+      "lemley_C": 268,
+      "ratio_C": 3.941,
+      "err_C": 9.441466109136565e-15,
+      "our_R": 90,
+      "lemley_R": 178,
+      "ratio_R": 1.978,
+      "err_R": 0.0
+    },
+    "n=5": {
+      "dim": 32,
+      "our_C": 227,
+      "lemley_C": 796,
+      "ratio_C": 3.507,
+      "err_C": 1.859350133011823e-14,
+      "our_R": 296,
+      "lemley_R": 490,
+      "ratio_R": 1.655,
+      "err_R": 8.970602038971265e-14
+    },
+    "n=6": {
+      "dim": 64,
+      "our_C": 609,
+      "lemley_C": 2140,
+      "ratio_C": 3.514,
+      "err_C": 1.807312143953211e-14,
+      "our_R": 821,
+      "lemley_R": 1258,
+      "ratio_R": 1.532,
+      "err_R": 2.842170943040401e-14
+    },
+    "n=7": {
+      "dim": 128,
+      "our_C": 1533,
+      "lemley_C": 5404,
+      "ratio_C": 3.525,
+      "err_C": 3.040633126371917e-14,
+      "our_R": 2111,
+      "lemley_R": 3082,
+      "ratio_R": 1.46,
+      "err_R": 4.085620730620576e-14
+    }
+  },
+  "comparison_table": [
+    {
+      "n": 3,
+      "N": 8,
+      "our_C": 20,
+      "lemley_C": 76,
+      "our_R": 24,
+      "lemley_R": 58
+    },
+    {
+      "n": 4,
+      "N": 16,
+      "our_C": 68,
+      "lemley_C": 268,
+      "our_R": 90,
+      "lemley_R": 178
+    },
+    {
+      "n": 5,
+      "N": 32,
+      "our_C": 227,
+      "lemley_C": 796,
+      "our_R": 296,
+      "lemley_R": 490
+    },
+    {
+      "n": 6,
+      "N": 64,
+      "our_C": 609,
+      "lemley_C": 2140,
+      "our_R": 821,
+      "lemley_R": 1258
+    },
+    {
+      "n": 7,
+      "N": 128,
+      "our_C": 1533,
+      "lemley_C": 5404,
+      "our_R": 2111,
+      "lemley_R": 3082
+    },
+    {
+      "n": 8,
+      "N": 256,
+      "our_C": 3701,
+      "lemley_C": 13084,
+      "our_R": 5171,
+      "lemley_R": 7306
+    },
+    {
+      "n": 10,
+      "N": 1024,
+      "our_C": 19909,
+      "lemley_C": 70684,
+      "our_R": 28331,
+      "lemley_R": 38410
+    },
+    {
+      "n": 12,
+      "N": 4096,
+      "our_C": 100101,
+      "lemley_C": 356380,
+      "our_R": 144011,
+      "lemley_R": 190474
+    },
+    {
+      "n": 16,
+      "N": 65536,
+      "our_C": 2256901,
+      "lemley_C": 8060956,
+      "our_R": 3287051,
+      "lemley_R": 4227082
+    },
+    {
+      "n": 20,
+      "N": 1048576,
+      "our_C": 46596101,
+      "lemley_C": 166723612,
+      "our_R": 68321291,
+      "lemley_R": 86507530
+    }
+  ]
+}

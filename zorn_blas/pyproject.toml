@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "zorn-blas"
+version = "0.1.0"
+description = "Formally certified world-record bilinear GEMM & quasilinear Cayley-Dickson kernels (8D Octonions, 16D Sedenions, 32D-128D Pathions/Chingons/Routons, sl_3, so_5, 16D PGA Cl(3,0,1))."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24"]
+license = {text = "Dual-licensed: MIT (academic/open-source) or Commercial License"}
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["zorn_blas*"]

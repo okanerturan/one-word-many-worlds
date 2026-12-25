@@ -1,0 +1,7 @@
+{
+  "theorem_1_polarization_equivalence": true,
+  "theorem_2_balanced_binary_uniqueness": true,
+  "theorem_3_bilinear_linearization": true,
+  "theorem_4_iszero_output_determinism": true,
+  "theorem_5_inversion_determinism": true
+}

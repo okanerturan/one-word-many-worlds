@@ -1,0 +1,64 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+
+# macOS & Editors
+.DS_Store
+*.swp
+*.swo
+
+# Rust build artifacts
+**/target/
+
+# Excluded local non-research kit
+monetization_kit/
+
+# Large scratch dumps & binary seeds
+*.bin
+*.log
+*.tmp
+prime_intellect/heilbronn/heilbronn_convex_gpu.json
+hyperzk/polar_verify/bench_exports/
+
+# Compiled C / C++ / Objective-C++ / Metal binaries (source files *.c/*.mm/*.rs are tracked)
+hyperzk/metal_prover/m5_hyperzk_engine
+hyperzk/metal_prover/m5_pairing_fp12_gpu
+prime_intellect/accelerate_lbfgs/prime_fft_lbfgs
+prime_intellect/accelerate_lbfgs/prime_fft_spg_v2
+prime_intellect/autocorr/autocorr_c1_c2_accelerate
+prime_intellect/autocorr/c2_primal_dual_rocket
+prime_intellect/autocorr/c2_triplet_breakthrough
+prime_intellect/autocorr/c2_turbo_accelerate
+prime_intellect/erdos36/erdos36_accelerate
+prime_intellect/erdos36/erdos36_asymmetric_turbo
+prime_intellect/heilbronn/heilbronn_convex_metal
+prime_intellect/heilbronn/heilbronn_metal_gpu
+quantum_forge/qldpc/bposd_benchmark
+quantum_forge/qldpc/exact_distance_prover
+quantum_forge/qldpc/exact_orbit_prover
+quantum_forge/qldpc/isd_stress_test
+quantum_forge/qldpc/qldpc_2bga_forge
+quantum_forge/qldpc/qldpc_exhaustive_forge
+quantum_forge/qldpc/qldpc_medium_hunt
+quantum_forge/qldpc/qldpc_super_forge
+quantum_forge/triorthogonal/triortho_bch_forge
+quantum_forge/triorthogonal/triortho_forge
+quantum_forge/triorthogonal/triortho_gamma_breaker
+quantum_forge/triorthogonal/triortho_laser_tabu
+quantum_forge/triorthogonal/triortho_super_breaker
+rsi_discovery/ame84/ame84_f4_and_deform
+rsi_discovery/ame84/m5_ame84_engine
+rsi_discovery/ame84/m5_ame84_graph_climber
+rsi_discovery/discoveries/verify_exact_c
+rsi_discovery/m5_cartan_e6_engine
+rsi_discovery/metal_opt/m5_equiv_lm
+rsi_discovery/metal_opt/m5_skew_engine
+rsi_discovery/metal_opt/m5_spacemode_engine
+rsi_discovery/metal_opt/m5_tensor_engine
+rsi_discovery/metal_opt/m5_z2_engine
+rsi_discovery/metal_test/test_metal_rt

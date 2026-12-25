@@ -1,0 +1,30 @@
+{
+  "elapsed_s": 45.83,
+  "wins": {
+    "sedenion": {
+      "rank": 113,
+      "exact": true,
+      "elapsed_s": 14.61196
+    },
+    "sl3_lie": {
+      "rank": 20,
+      "exact": true,
+      "elapsed_s": 7.949949999999999
+    },
+    "octonion": {
+      "rank": 29,
+      "exact": true,
+      "elapsed_s": 9.513309999999999
+    },
+    "cross7d": {
+      "rank": 23,
+      "exact": true,
+      "elapsed_s": 7.425680000000001
+    },
+    "dual_quaternion": {
+      "rank": 24,
+      "exact": true,
+      "elapsed_s": 6.0327
+    }
+  }
+}

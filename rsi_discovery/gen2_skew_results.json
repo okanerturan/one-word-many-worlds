@@ -1,0 +1,106 @@
+{
+  "elapsed_s": 151.24,
+  "rows": [
+    {
+      "name": "cross7d",
+      "P": 9,
+      "R": 18,
+      "res": {
+        "form": "skew_paired",
+        "d": 7,
+        "pairs": 9,
+        "rank": 18,
+        "restarts": 4096,
+        "gpu_ms": 3917.1,
+        "lm_ms": 1913.9,
+        "total_ms": 5938.21,
+        "gpu_best_l2": 1.525896,
+        "lm_best_max_res": 0.245429,
+        "best_max_norm": 12.656759,
+        "exact_hits": 0
+      },
+      "krawczyk": null
+    },
+    {
+      "name": "sl3_lie",
+      "P": 10,
+      "R": 20,
+      "res": {
+        "form": "skew_paired",
+        "d": 8,
+        "pairs": 10,
+        "rank": 20,
+        "restarts": 4096,
+        "gpu_ms": 7988.9,
+        "lm_ms": 3527.31,
+        "total_ms": 11544.02,
+        "gpu_best_l2": 0.4237766,
+        "lm_best_max_res": 0.1829321,
+        "best_max_norm": 13.687412,
+        "exact_hits": 0
+      },
+      "krawczyk": null
+    },
+    {
+      "name": "so5_lie",
+      "P": 16,
+      "R": 32,
+      "res": {
+        "form": "skew_paired",
+        "d": 10,
+        "pairs": 16,
+        "rank": 32,
+        "restarts": 3072,
+        "gpu_ms": 24933.82,
+        "lm_ms": 22748.64,
+        "total_ms": 47716.34,
+        "gpu_best_l2": 0.001253584,
+        "lm_best_max_res": 3.485536e-05,
+        "best_max_norm": 2.566833,
+        "exact_hits": 0
+      },
+      "krawczyk": null
+    },
+    {
+      "name": "so5_lie",
+      "P": 15,
+      "R": 30,
+      "res": {
+        "form": "skew_paired",
+        "d": 10,
+        "pairs": 15,
+        "rank": 30,
+        "restarts": 3072,
+        "gpu_ms": 23633.44,
+        "lm_ms": 22075.0,
+        "total_ms": 45742.52,
+        "gpu_best_l2": 0.01512335,
+        "lm_best_max_res": 0.0001170977,
+        "best_max_norm": 10.176748,
+        "exact_hits": 0
+      },
+      "krawczyk": null
+    },
+    {
+      "name": "so5_lie",
+      "P": 14,
+      "R": 28,
+      "res": {
+        "form": "skew_paired",
+        "d": 10,
+        "pairs": 14,
+        "rank": 28,
+        "restarts": 3072,
+        "gpu_ms": 22027.05,
+        "lm_ms": 17917.31,
+        "total_ms": 39977.66,
+        "gpu_best_l2": 0.9896302,
+        "lm_best_max_res": 0.1462217,
+        "best_max_norm": 3.019693,
+        "exact_hits": 0
+      },
+      "krawczyk": null
+    }
+  ],
+  "certified": []
+}

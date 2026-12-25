@@ -1,0 +1,219 @@
+{
+  "elapsed_s": 295.3,
+  "rows": [
+    {
+      "name": "cross7d",
+      "P": 9,
+      "Q": 0,
+      "R": 18,
+      "res": {
+        "form": "z2_equivariant",
+        "d": 7,
+        "P": 9,
+        "Q": 0,
+        "rank": 18,
+        "M_even": 171,
+        "restarts": 4096,
+        "gpu_ms": 12305.24,
+        "lm_ms": 3717.9,
+        "total_ms": 16148.75,
+        "gpu_best_l2": 0.01066133,
+        "lm_best_max_res": 0.0002082978,
+        "best_max_norm": 13.096646,
+        "exact_hits": 0
+      },
+      "krawczyk": null
+    },
+    {
+      "name": "cross7d",
+      "P": 8,
+      "Q": 1,
+      "R": 17,
+      "res": {
+        "form": "z2_equivariant",
+        "d": 7,
+        "P": 8,
+        "Q": 1,
+        "rank": 17,
+        "M_even": 171,
+        "restarts": 4096,
+        "gpu_ms": 11442.52,
+        "lm_ms": 2764.12,
+        "total_ms": 14230.94,
+        "gpu_best_l2": 1.17243,
+        "lm_best_max_res": 0.0687192,
+        "best_max_norm": 24.999765,
+        "exact_hits": 0
+      },
+      "krawczyk": null
+    },
+    {
+      "name": "octonion",
+      "P": 12,
+      "Q": 0,
+      "R": 24,
+      "res": {
+        "form": "z2_equivariant",
+        "d": 8,
+        "P": 12,
+        "Q": 0,
+        "rank": 24,
+        "M_even": 256,
+        "restarts": 4096,
+        "gpu_ms": 31723.24,
+        "lm_ms": 14603.36,
+        "total_ms": 46362.04,
+        "gpu_best_l2": 0.003222939,
+        "lm_best_max_res": 3.969064e-15,
+        "best_max_norm": 2.638468,
+        "exact_hits": 1
+      },
+      "krawczyk": {
+        "certified": false,
+        "reason": "Z2 Jacobian ill-conditioned (cond=2.27e+17)",
+        "flt_res": 4.204978166518485e-15,
+        "cond": 2.2727638467657267e+17,
+        "max_norm": 2.6384678235175
+      }
+    },
+    {
+      "name": "octonion",
+      "P": 11,
+      "Q": 1,
+      "R": 23,
+      "res": {
+        "form": "z2_equivariant",
+        "d": 8,
+        "P": 11,
+        "Q": 1,
+        "rank": 23,
+        "M_even": 256,
+        "restarts": 4096,
+        "gpu_ms": 31516.99,
+        "lm_ms": 13772.94,
+        "total_ms": 45319.39,
+        "gpu_best_l2": 0.04408998,
+        "lm_best_max_res": 0.000197253,
+        "best_max_norm": 21.339155,
+        "exact_hits": 0
+      },
+      "krawczyk": null
+    },
+    {
+      "name": "sl3_lie",
+      "P": 9,
+      "Q": 1,
+      "R": 19,
+      "res": {
+        "form": "z2_equivariant",
+        "d": 8,
+        "P": 9,
+        "Q": 1,
+        "rank": 19,
+        "M_even": 256,
+        "restarts": 4096,
+        "gpu_ms": 25931.61,
+        "lm_ms": 6412.42,
+        "total_ms": 32374.27,
+        "gpu_best_l2": 0.01446906,
+        "lm_best_max_res": 0.0002060065,
+        "best_max_norm": 11.400039,
+        "exact_hits": 0
+      },
+      "krawczyk": null
+    },
+    {
+      "name": "sl3_lie",
+      "P": 9,
+      "Q": 0,
+      "R": 18,
+      "res": {
+        "form": "z2_equivariant",
+        "d": 8,
+        "P": 9,
+        "Q": 0,
+        "rank": 18,
+        "M_even": 256,
+        "restarts": 4096,
+        "gpu_ms": 26022.17,
+        "lm_ms": 5056.63,
+        "total_ms": 31109.32,
+        "gpu_best_l2": 0.02523394,
+        "lm_best_max_res": 0.0001742452,
+        "best_max_norm": 12.802218,
+        "exact_hits": 0
+      },
+      "krawczyk": null
+    },
+    {
+      "name": "split_octonion",
+      "P": 10,
+      "Q": 0,
+      "R": 20,
+      "res": {
+        "form": "z2_equivariant",
+        "d": 8,
+        "P": 10,
+        "Q": 0,
+        "rank": 20,
+        "M_even": 256,
+        "restarts": 4096,
+        "gpu_ms": 29655.35,
+        "lm_ms": 10510.73,
+        "total_ms": 40194.51,
+        "gpu_best_l2": 0.01821451,
+        "lm_best_max_res": 4.669206e-05,
+        "best_max_norm": 9.944193,
+        "exact_hits": 0
+      },
+      "krawczyk": null
+    },
+    {
+      "name": "dual_quaternion",
+      "P": 11,
+      "Q": 0,
+      "R": 22,
+      "res": {
+        "form": "z2_equivariant",
+        "d": 8,
+        "P": 11,
+        "Q": 0,
+        "rank": 22,
+        "M_even": 256,
+        "restarts": 4096,
+        "gpu_ms": 27586.19,
+        "lm_ms": 8076.29,
+        "total_ms": 35694.74,
+        "gpu_best_l2": 0.00134771,
+        "lm_best_max_res": 5.07647e-05,
+        "best_max_norm": 5.027188,
+        "exact_hits": 0
+      },
+      "krawczyk": null
+    },
+    {
+      "name": "dual_quaternion",
+      "P": 10,
+      "Q": 0,
+      "R": 20,
+      "res": {
+        "form": "z2_equivariant",
+        "d": 8,
+        "P": 10,
+        "Q": 0,
+        "rank": 20,
+        "M_even": 256,
+        "restarts": 4096,
+        "gpu_ms": 26609.82,
+        "lm_ms": 6857.54,
+        "total_ms": 33496.17,
+        "gpu_best_l2": 0.001438633,
+        "lm_best_max_res": 5.406758e-05,
+        "best_max_norm": 5.097029,
+        "exact_hits": 0
+      },
+      "krawczyk": null
+    }
+  ],
+  "certified": []
+}

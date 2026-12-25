@@ -1,0 +1,9 @@
+[project]
+name = "one-word-many-worlds"
+version = "0.2.0"
+description = "Unsupervised cross-signature algebraic interface invention, equality saturation, and wake-sleep abstraction learning across math, bitvectors, quantum circuits, tropical DP, and tensor compilers."
+requires-python = ">=3.11"
+dependencies = [
+    "numpy",
+    "z3-solver",
+]

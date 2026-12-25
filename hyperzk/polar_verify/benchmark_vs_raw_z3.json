@@ -1,0 +1,123 @@
+[
+  {
+    "name": "IsZero_SAFE",
+    "constraints": 3,
+    "raw_z3_result": "timeout",
+    "raw_z3_ms": 3016.938,
+    "polar_rust_ms": 0.001,
+    "polar_z3_core_ms": 0.0,
+    "polar_total_ms": 0.001,
+    "speedup": 3016937.75,
+    "final_status": "CertifiedOutputDeterministic"
+  },
+  {
+    "name": "IsZero_MISSING_ORTHO",
+    "constraints": 2,
+    "raw_z3_result": "sat",
+    "raw_z3_ms": 5.397,
+    "polar_rust_ms": 0.01,
+    "polar_z3_core_ms": 0.0,
+    "polar_total_ms": 0.01,
+    "speedup": 539.66,
+    "final_status": "UnderconstrainedJacobianNullspace"
+  },
+  {
+    "name": "Num2Bits_64_SAFE",
+    "constraints": 65,
+    "raw_z3_result": "timeout",
+    "raw_z3_ms": 11406.51,
+    "polar_rust_ms": 0.026,
+    "polar_z3_core_ms": 0.0,
+    "polar_total_ms": 0.026,
+    "speedup": 438711.92,
+    "final_status": "CertifiedFullyDeterministic"
+  },
+  {
+    "name": "Num2Bits_64_MISSING_BOOL",
+    "constraints": 64,
+    "raw_z3_result": "timeout",
+    "raw_z3_ms": 11079.42,
+    "polar_rust_ms": 0.014,
+    "polar_z3_core_ms": 0.0,
+    "polar_total_ms": 0.014,
+    "speedup": 791387.13,
+    "final_status": "UnderconstrainedMissingBooleanBit"
+  },
+  {
+    "name": "Num2Bits_254_MOD_P_ALIAS",
+    "constraints": 255,
+    "raw_z3_result": "timeout",
+    "raw_z3_ms": 3219.544,
+    "polar_rust_ms": 0.073,
+    "polar_z3_core_ms": 0.0,
+    "polar_total_ms": 0.073,
+    "speedup": 44103.35,
+    "final_status": "UnderconstrainedModPAlias"
+  },
+  {
+    "name": "Num2Bits_253_SAFE",
+    "constraints": 254,
+    "raw_z3_result": "timeout",
+    "raw_z3_ms": 3541.852,
+    "polar_rust_ms": 0.079,
+    "polar_z3_core_ms": 0.0,
+    "polar_total_ms": 0.079,
+    "speedup": 44833.56,
+    "final_status": "CertifiedFullyDeterministic"
+  },
+  {
+    "name": "Poseidon_10x_SAFE",
+    "constraints": 1921,
+    "raw_z3_result": "timeout",
+    "raw_z3_ms": 3662.675,
+    "polar_rust_ms": 7.854,
+    "polar_z3_core_ms": 0.0,
+    "polar_total_ms": 7.854,
+    "speedup": 466.35,
+    "final_status": "CertifiedFullyDeterministic"
+  },
+  {
+    "name": "MerkleInclusion_d16_SAFE",
+    "constraints": 3138,
+    "raw_z3_result": "timeout",
+    "raw_z3_ms": 4583.03,
+    "polar_rust_ms": 11.371,
+    "polar_z3_core_ms": 0.0,
+    "polar_total_ms": 11.371,
+    "speedup": 403.05,
+    "final_status": "CertifiedFullyDeterministic"
+  },
+  {
+    "name": "MerkleInclusion_d16_UNCONSTRAINED_WIRE",
+    "constraints": 3137,
+    "raw_z3_result": "timeout",
+    "raw_z3_ms": 4591.156,
+    "polar_rust_ms": 18.313,
+    "polar_z3_core_ms": 0.0,
+    "polar_total_ms": 18.313,
+    "speedup": 250.7,
+    "final_status": "UnderconstrainedJacobianNullspace"
+  },
+  {
+    "name": "MegaCircuit_10k_SAFE",
+    "constraints": 16453,
+    "raw_z3_result": "timeout",
+    "raw_z3_ms": 27233.149,
+    "polar_rust_ms": 59.406,
+    "polar_z3_core_ms": 0.0,
+    "polar_total_ms": 59.406,
+    "speedup": 458.42,
+    "final_status": "CertifiedOutputDeterministic"
+  },
+  {
+    "name": "SquareRoot_SIGN_AMBIGUITY",
+    "constraints": 3,
+    "raw_z3_result": "sat",
+    "raw_z3_ms": 75.843,
+    "polar_rust_ms": 0.0,
+    "polar_z3_core_ms": 0.0,
+    "polar_total_ms": 0.0,
+    "speedup": 75842.67,
+    "final_status": "UnderconstrainedQuadraticSign"
+  }
+]

@@ -1,0 +1,244 @@
+{
+  "all_certified_claims_passed": true,
+  "total_verify_s": 3.358,
+  "ground_truth_invariants": {
+    "octonion_nnz": 64,
+    "octonion_hurwitz_max_err": 5.684341886080802e-14,
+    "sedenion_nnz": 256,
+    "sedenion_flexibility_max_err": 1.4210854715202004e-14,
+    "sedenion_zero_divisor_witness": "(e_1 + e_10) * (e_4 - e_15) == 0",
+    "sl3_jacobi_max_err": 7.105427357601002e-15
+  },
+  "world_record_1a_octonion_R_24_C6": {
+    "certified": true,
+    "proof_method": "C6-Hexagonal Q(sqrt(3)) Exact Fraction Krawczyk",
+    "rank": 24,
+    "exact_delta_0": 2.3892868339969974e-14,
+    "exact_L_0": 3.134154310652805e-08,
+    "certified_radius_r": 9.557147635523743e-14,
+    "contraction_alpha": 3.293236271903205e-08,
+    "safety_margin_1_over_alpha": 30365267.397655826,
+    "std_512_max_err": 1.3184189194379452e-13,
+    "verify_time_s": 0.204
+  },
+  "world_record_1b_octonion_R_24_V4": {
+    "certified": true,
+    "proof_method": "V4 = Z_2^2 Pure-Integer Exact Fraction Krawczyk (ZERO sqrt(3)!)",
+    "rank": 24,
+    "exact_delta_0": 9.840714736122087e-15,
+    "exact_L_0": 3.318045008843584e-08,
+    "certified_radius_r": 3.936286025056577e-14,
+    "contraction_alpha": 3.33497927618141e-08,
+    "safety_margin_1_over_alpha": 29985193.82540247,
+    "max_factor_norm": 2.017579498407692,
+    "std_512_max_err": 9.103828801926284e-15,
+    "verify_time_s": 0.106
+  },
+  "world_record_2_octonion_C_20_exact": {
+    "certified": true,
+    "rank": 20,
+    "prev_2026_record": 21,
+    "field": "Exact Q(i, sqrt(15)) <= C (3-line closed-form on a^4 - b^4 + 4ab = 0, ZERO floats!)",
+    "exact_512_Qisqrt15": true,
+    "z3_smt_32_ring_components_unsat": true,
+    "corollary_sedenion_C_rank": 80,
+    "corollary_pathion_C_rank": 320,
+    "verify_time_s": 0.238
+  },
+  "world_record_3_sl3_Q_19_exact": {
+    "certified": true,
+    "rank": 19,
+    "prev_2026_record": 20,
+    "common_denom": 36,
+    "characteristic_guard": "char not in {2, 3} (exact projective 5-arc bound: p >= 5!)",
+    "exact_int64_512_cleared_denom": true,
+    "exact_noncomm_3x3_matrix": true,
+    "z3_smt_unsat_8_coords": true,
+    "verify_time_s": 0.437
+  },
+  "world_record_4_sedenion_Z_109_exact": {
+    "name": "Sedenion_Z_R109",
+    "rank": 109,
+    "max_abs_coeff": 2,
+    "total_nnz": 1234,
+    "exact_int64_all_entries": true,
+    "entries_checked": 4096,
+    "exact_int64_noncomm_3x3_matrix": true,
+    "z3_smt_proved_all_coords": true,
+    "z3_ms": 62.4,
+    "verify_time_s": 0.065
+  },
+  "world_record_5_sedenion_R_90_krawczyk": {
+    "certified": true,
+    "rank": 90,
+    "prev_4x24_barrier": 96,
+    "prev_2026_record": 115,
+    "prev_lemley_sept2026": 178,
+    "contraction_alpha": 2.5462710522509523e-06,
+    "safety_margin_1_over_alpha": 392731.2,
+    "certified_radius_r": 2.62289815977957e-12,
+    "max_factor_norm": 4.075230206057313,
+    "full_4096_float_err": 1.9317880628477724e-14,
+    "verify_time_s": 2.048
+  },
+  "world_record_6_sedenion_C_68_and_Qi_71_exact": {
+    "certified": true,
+    "rank_Qisqrt15": 68,
+    "rank_pure_Qi": 71,
+    "prev_4x20_barrier": 80,
+    "prev_2026_record": 115,
+    "prev_lemley_sept2026": 268,
+    "exact_4096_Qisqrt15": true,
+    "exact_4096_pure_Qi": true,
+    "verify_time_s": 0.047
+  },
+  "world_record_7_universal_zorn_infinite_tower": {
+    "certified": true,
+    "base_case_c4": 68,
+    "asymptotic_C": "2.50 N log_2 N (vs Lemley Sept 2026 9.00 N log_2 N -> 3.60x faster!)",
+    "asymptotic_R": "3.75 N log_2 N (vs Lemley Sept 2026 4.50 N log_2 N -> beats for all n >= 4!)",
+    "zorn_halving_levels": [
+      "A_3_dim_8",
+      "A_4_dim_16",
+      "A_5_dim_32",
+      "A_6_dim_64",
+      "A_7_dim_128"
+    ],
+    "real_zorn_star_exact_QS3_levels": [
+      "m=1",
+      "m=15",
+      "m=2",
+      "m=3",
+      "m=7"
+    ],
+    "executable_verified": {
+      "n=4": {
+        "dim": 16,
+        "our_C": 68,
+        "lemley_C": 268,
+        "our_R": 90,
+        "lemley_R": 178
+      },
+      "n=5": {
+        "dim": 32,
+        "our_C": 227,
+        "lemley_C": 796,
+        "our_R": 296,
+        "lemley_R": 490
+      },
+      "n=6": {
+        "dim": 64,
+        "our_C": 609,
+        "lemley_C": 2140,
+        "our_R": 821,
+        "lemley_R": 1258
+      },
+      "n=7": {
+        "dim": 128,
+        "our_C": 1533,
+        "lemley_C": 5404,
+        "our_R": 2111,
+        "lemley_R": 3082
+      }
+    },
+    "verify_time_s": 0.176
+  },
+  "world_record_8_koszul_lower_bounds_and_albert": {
+    "certified": true,
+    "exact_mod_prime": 1000000007,
+    "bounds": {
+      "albert_J3O_trace": {
+        "lb": 48,
+        "exact_rank": 3318,
+        "rank1_bound": 70,
+        "k": 9,
+        "p": 4
+      },
+      "cartan_cubic_E6": {
+        "lb": 48,
+        "exact_rank": 3318,
+        "rank1_bound": 70,
+        "k": 9,
+        "p": 4
+      },
+      "sedenion": {
+        "lb": 29,
+        "exact_rank": 2016,
+        "rank1_bound": 70,
+        "k": 9,
+        "p": 4
+      },
+      "so5_lie": {
+        "lb": 17,
+        "exact_rank": 1136,
+        "rank1_bound": 70,
+        "k": 9,
+        "p": 4
+      }
+    },
+    "albert_J3O_sandwich_C": "48 <= R_bar_C(J_3(O)) <= R_C(J_3(O)) <= 131 (vs 729 naive, exact Q(i,sqrt(15)))",
+    "albert_J3O_upper_R": 147,
+    "verify_time_s": 0.003
+  },
+  "world_record_9_kochen_specker_3d31_and_8d34": {
+    "certified": true,
+    "ks_3d_conway_kochen": {
+      "rays": 31,
+      "bases": 17,
+      "orthogonal_edges": 71,
+      "ring": "Z[sqrt(3)]",
+      "exact_orthogonality": true,
+      "z3_unsat": true
+    },
+    "ks_8d_e8_roots": {
+      "rays": 34,
+      "bases": 9,
+      "orthogonal_edges": 337,
+      "ring": "Z (E_8 root system)",
+      "exact_orthogonality": true,
+      "z3_unsat": true
+    },
+    "verify_time_s": 0.015
+  },
+  "tied_record_octonion_Z_29": {
+    "name": "Octonion_Z_R29",
+    "rank": 29,
+    "max_abs_coeff": 2,
+    "total_nnz": 256,
+    "exact_int64_all_entries": true,
+    "entries_checked": 512,
+    "exact_int64_noncomm_3x3_matrix": true,
+    "z3_smt_proved_all_coords": true,
+    "z3_ms": 4.7,
+    "verify_time_s": 0.005
+  },
+  "new_record_so5_Z_41": {
+    "name": "so5_lie_Z_R41",
+    "rank": 41,
+    "max_abs_coeff": 2,
+    "total_nnz": 284,
+    "exact_int64_all_entries": true,
+    "entries_checked": 1000,
+    "exact_int64_noncomm_3x3_matrix": true,
+    "z3_smt_proved_all_coords": true,
+    "z3_ms": 5.3,
+    "verify_time_s": 0.006
+  },
+  "uncertified_numerical_candidates": [
+    {
+      "name": "cross7d",
+      "rank": 18,
+      "prev_2026_record": 19,
+      "float64_err": 9.39045827147966e-16,
+      "max_norm": 1.8020599110996005,
+      "formally_certified": false
+    },
+    {
+      "name": "AME(8,4)",
+      "exact_cuts": "34/35 (68/70)",
+      "method": "GF(4) stabilizer seed (0.00s) + U(256) AMX deformer",
+      "status": "matches 2026 record; cut 35 remains open"
+    }
+  ],
+  "lean4_certificate_file": "/Users/okan/code/one-word-many-worlds/rsi_discovery/discoveries/world_records.lean"
+}
