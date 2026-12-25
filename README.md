@@ -28,7 +28,7 @@ Full report: [`rsi_discovery/RSI_DISCOVERY_REPORT.md`](rsi_discovery/RSI_DISCOVE
 - **Exact Modular Lower Bounds & Kochen–Specker Contextuality:** Exact $\mathbb{F}_{10^9+7}$ Koszul border-rank lower bounds ($\underline{R}_{\mathbb{C}}(J_3(\mathbb{O})) \ge 48$, $\underline{R}_{\mathbb{C}}(N_{E_6}) \ge 48$, $\underline{R}_{\mathbb{C}}(\mathbb{S}) \ge 29$) plus exact algebraic + Z3 `unsat` rediscovery of 3D Conway–Kochen (31 rays / 17 bases) and 8D $E_8$ (34 rays / 9 bases).
 
 ### 3. [`prime_intellect/`](prime_intellect/) — Exact-Certified Extremal Combinatorics & Exceptional Algebras
-Full report: [`prime_intellect/PRIME_INTELLECT_PAPER.md`](prime_intellect/PRIME_INTELLECT_PAPER.md)
+Full report: [`prime_intellect/PRIME_INTELLECT_REPORT.md`](prime_intellect/PRIME_INTELLECT_REPORT.md)
 - **Erdős Problem #36 (Minimum Overlap):** Exact integer-grid certificate achieving **`0.380905989466`** (improving on AlphaEvolve's published `0.380924`).
 - **Convex Heilbronn Triangle Problem:** Exact rational `Fraction` certificates for **$n = 13$ (`0.0309372079`)** and **$n = 14$ (`0.0278355805`)** (improving on AlphaEvolve's published bounds), plus $n = 15, 16$ and triangle-domain $n = 11$.
 - **Autocorrelation Inequalities ($C_1, C_2$):** Exact verified $C_1 \le 1.5125$ and primal-dual certified $C_2 \ge 0.93975237$.
