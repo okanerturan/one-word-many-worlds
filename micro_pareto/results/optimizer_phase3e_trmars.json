@@ -1,0 +1,159 @@
+[
+  {
+    "name": "pe_normuon_s137",
+    "kind": "pe_normuon",
+    "seed": 137,
+    "kw": {},
+    "val_bpb": 1.636800026665023,
+    "val_loss": 3.2908701952401693,
+    "elapsed_s": 107.74094966612756,
+    "history": [
+      {
+        "step": 100,
+        "tokens": 1638400,
+        "train_loss": 4.955897855758667,
+        "val_loss": 4.011434555053711,
+        "val_bpb": 1.995191483448263,
+        "elapsed_s": 24.39090595813468,
+        "tok_per_s": 67172.57664853455,
+        "qat_active": false
+      },
+      {
+        "step": 200,
+        "tokens": 3276800,
+        "train_loss": 3.816238329410553,
+        "val_loss": 3.6714157327429042,
+        "val_bpb": 1.8260742638660663,
+        "elapsed_s": 45.103234000038356,
+        "tok_per_s": 72651.10967424672,
+        "qat_active": false
+      },
+      {
+        "step": 300,
+        "tokens": 4915200,
+        "train_loss": 3.5797847008705137,
+        "val_loss": 3.5090746545172355,
+        "val_bpb": 1.745329699236038,
+        "elapsed_s": 83.67783587495796,
+        "tok_per_s": 58739.56883092573,
+        "qat_active": false
+      },
+      {
+        "step": 400,
+        "tokens": 6553600,
+        "train_loss": 3.370270140171051,
+        "val_loss": 3.2908701952401693,
+        "val_bpb": 1.636800026665023,
+        "elapsed_s": 106.6750380829908,
+        "tok_per_s": 61435.178442602904,
+        "qat_active": false
+      }
+    ]
+  },
+  {
+    "name": "tr_mars_pe_g015_s137",
+    "kind": "mars_pe_normuon",
+    "seed": 137,
+    "kw": {
+      "mars_gamma": 0.015
+    },
+    "val_bpb": 1.639397587339067,
+    "val_loss": 3.2960927238712063,
+    "elapsed_s": 99.29902749997564,
+    "history": [
+      {
+        "step": 100,
+        "tokens": 1638400,
+        "train_loss": 4.949858722686767,
+        "val_loss": 4.002654703561362,
+        "val_bpb": 1.9908245955723516,
+        "elapsed_s": 14.847372166113928,
+        "tok_per_s": 110349.49361202859,
+        "qat_active": false
+      },
+      {
+        "step": 200,
+        "tokens": 3276800,
+        "train_loss": 3.8048955273628233,
+        "val_loss": 3.6606101333320913,
+        "val_bpb": 1.8206998174873146,
+        "elapsed_s": 51.19294041604735,
+        "tok_per_s": 64008.82569684995,
+        "qat_active": false
+      },
+      {
+        "step": 300,
+        "tokens": 4915200,
+        "train_loss": 3.57147846698761,
+        "val_loss": 3.5045352743817615,
+        "val_bpb": 1.743071920263919,
+        "elapsed_s": 81.5897787080612,
+        "tok_per_s": 60242.840191872834,
+        "qat_active": false
+      },
+      {
+        "step": 400,
+        "tokens": 6553600,
+        "train_loss": 3.369179379940033,
+        "val_loss": 3.2960927238712063,
+        "val_bpb": 1.639397587339067,
+        "elapsed_s": 97.99044637498446,
+        "tok_per_s": 66879.98924835023,
+        "qat_active": false
+      }
+    ]
+  },
+  {
+    "name": "tr_mars_pe_g015_s42",
+    "kind": "mars_pe_normuon",
+    "seed": 42,
+    "kw": {
+      "mars_gamma": 0.015
+    },
+    "val_bpb": 1.6019032440547052,
+    "val_loss": 3.22070842842003,
+    "elapsed_s": 155.2533180839382,
+    "history": [
+      {
+        "step": 100,
+        "tokens": 1638400,
+        "train_loss": 4.947925171852112,
+        "val_loss": 4.0024477698586205,
+        "val_bpb": 1.9907216717041738,
+        "elapsed_s": 32.277769500156865,
+        "tok_per_s": 50759.393395880026,
+        "qat_active": false
+      },
+      {
+        "step": 200,
+        "tokens": 3276800,
+        "train_loss": 3.8012881207466127,
+        "val_loss": 3.642790765886183,
+        "val_bpb": 1.8118368908508273,
+        "elapsed_s": 111.91428775014356,
+        "tok_per_s": 29279.550143907312,
+        "qat_active": false
+      },
+      {
+        "step": 300,
+        "tokens": 4915200,
+        "train_loss": 3.53342223405838,
+        "val_loss": 3.432313151173777,
+        "val_bpb": 1.707150365726881,
+        "elapsed_s": 139.32894445909187,
+        "tok_per_s": 35277.66623856928,
+        "qat_active": false
+      },
+      {
+        "step": 400,
+        "tokens": 6553600,
+        "train_loss": 3.2910033011436464,
+        "val_loss": 3.22070842842003,
+        "val_bpb": 1.6019032440547052,
+        "elapsed_s": 154.2283000841271,
+        "tok_per_s": 42492.849862348216,
+        "qat_active": false
+      }
+    ]
+  }
+]

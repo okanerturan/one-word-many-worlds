@@ -25,6 +25,15 @@ monetization_kit/
 prime_intellect/heilbronn/heilbronn_convex_gpu.json
 hyperzk/polar_verify/bench_exports/
 
+# Micro-LLM local datasets & heavy binary artifacts (reproduced via micro_pareto/prepare_data.py)
+micro_pareto/.venv/
+micro_pareto/data/*.npy
+micro_pareto/data/*.parquet
+micro_pareto/data/enwik8
+micro_pareto/data/*.model
+micro_pareto/data/*.vocab
+micro_pareto/artifacts/
+
 # Compiled C / C++ / Objective-C++ / Metal binaries (source files *.c/*.mm/*.rs are tracked)
 hyperzk/metal_prover/m5_hyperzk_engine
 hyperzk/metal_prover/m5_pairing_fp12_gpu

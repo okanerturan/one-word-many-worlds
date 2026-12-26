@@ -1,0 +1,68 @@
+[
+  {
+    "name": "R1_Dense6L_d256_Int8_Ref",
+    "params": 4067346,
+    "n_unique": 6,
+    "n_eff": 6,
+    "reloaded_val_bpb": 1.7324832627187838,
+    "quant_drop": 1.61147536770212e-05,
+    "total_artifact_mb": 3.6573047637939453,
+    "bits_per_param_disk": 7.483720342454268,
+    "elapsed_s": 68.73149162484333
+  },
+  {
+    "name": "R2_Dense6L_d256_ECSQ060",
+    "params": 4067346,
+    "n_unique": 6,
+    "n_eff": 6,
+    "reloaded_val_bpb": 1.7531618573071208,
+    "quant_drop": 1.806260631664891e-05,
+    "total_artifact_mb": 1.4974994659423828,
+    "bits_per_param_disk": 3.02927756822262,
+    "elapsed_s": 36.68615704099648
+  },
+  {
+    "name": "R3_Loop3x3_Eng8k_ECSQ065",
+    "params": 2571756,
+    "n_unique": 3,
+    "n_eff": 9,
+    "reloaded_val_bpb": 1.776292196210015,
+    "quant_drop": 1.1725309026822117e-05,
+    "total_artifact_mb": 1.0050630569458008,
+    "bits_per_param_disk": 3.184697148563083,
+    "elapsed_s": 76.84698345791548
+  },
+  {
+    "name": "R4_Loop2x4_Eng8k_ECSQ060",
+    "params": 1981016,
+    "n_unique": 2,
+    "n_eff": 8,
+    "reloaded_val_bpb": 1.79350939382376,
+    "quant_drop": -6.536887503294508e-06,
+    "total_artifact_mb": 0.8100242614746094,
+    "bits_per_param_disk": 3.3084841313750117,
+    "elapsed_s": 55.515005874913186
+  },
+  {
+    "name": "R5_Loop3x3_Eng16k_ECSQ070",
+    "params": 2833900,
+    "n_unique": 3,
+    "n_eff": 9,
+    "reloaded_val_bpb": 1.7653362147455236,
+    "quant_drop": 1.1047379921969025e-05,
+    "total_artifact_mb": 1.0906000137329102,
+    "bits_per_param_disk": 3.143300751614383,
+    "elapsed_s": 53.93096829182468
+  },
+  {
+    "name": "R6_Dense6L_d192_Eng16k_ECSQ065",
+    "params": 2843858,
+    "n_unique": 6,
+    "n_eff": 6,
+    "reloaded_val_bpb": 1.7758723236987404,
+    "quant_drop": -2.2033773945384638e-05,
+    "total_artifact_mb": 1.1294755935668945,
+    "bits_per_param_disk": 3.2469666206962513,
+    "elapsed_s": 25.38989445893094
+  }
+]

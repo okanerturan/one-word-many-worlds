@@ -2,7 +2,7 @@
 
 An open computational mathematics, formal verification, and systems-optimization research workspace built on a single Apple Silicon (M5) laptop.
 
-Every claimed mathematical bound, algebraic decomposition, quantum code distance, and cryptographic kernel in this repository is backed by **zero-floating-point-trust independent verification** (exact integer/rational arithmetic, exact Krawczyk/Kantorovich certification, Z3 SMT `unsat`, standalone C11 `__int128`, or exact syndrome-tree search) and covered by an automated unit test suite (`41/41` passing).
+Every claimed mathematical bound, algebraic decomposition, quantum code distance, cryptographic kernel, and micro-LLM Pareto frontier in this repository is backed by **independent verification** (exact integer/rational arithmetic, exact Krawczyk/Kantorovich certification, Z3 SMT `unsat`, standalone C11 `__int128`, exact syndrome-tree search, or exact `.zst` serialize-and-reload evaluation) and covered by an automated unit test suite (`47/47` passing).
 
 > **Scope & Honesty Note:** This is a collection of exploratory computational research code, formally verified explicit bounds, and high-performance C++/Rust/Metal solvers — *not* claims of resolving Millennium Prize Problems. Each module clearly distinguishes mathematically proven results from heuristic upper bounds and open gaps.
 
@@ -45,13 +45,24 @@ Full report: [`quantum_forge/QUANTUM_FORGE_PAPER.md`](quantum_forge/QUANTUM_FORG
 - **[`hyperzk/metal_prover/`](hyperzk/README.md):** Bit-exact Apple Silicon Metal GPU kernels for Radix-4 Bailey SRAM NTT (1M BabyBear points in `0.482 ms`), Poseidon2-t16 Merkle trees, and BLS12-381/BN254 $\mathbb{F}_{p^{12}}$ arithmetic.
 - **[`algosynth_zk/`](algosynth_zk/README.md):** Z3-verified Rust extension-field crate featuring Zero-Div3 Imaginary-Point Toom-3 (`45` $\mathbb{F}_p$ muls for $\mathbb{F}_{p^{12}}$) and 4-Fold Cyclotomic Gaussian Toom-6 (`33` muls).
 
+### 6. [`micro_pareto/`](micro_pareto/) — Micro-LLM Matrix Optimizer Study & Parameter-Golf Byte-Pareto Frontier (Apple M5 MLX)
+Full report: [`micro_pareto/MICRO_PARETO_REPORT.md`](micro_pareto/MICRO_PARETO_REPORT.md)
+- **Bit-Exact Unclipped `ECSQ-QAT` (Late-Polish 90%) + `zstd -19` FSE Coding:** Packs Transformer weights to **2.86–3.29 bits/param on disk** with **`±0.00004` BPB reload discrepancy** (strictly evaluated after reloading `.zst` artifacts from disk, including the 30 KB BPE tokenizer).
+- **Two-Regime Byte-Pareto Dominance vs 2026 SOTA (`ModernGPT + NorMuon`, Int8 AND Int4-PTQ):**
+  - *WikiText-103 BPE-2048 (`8.19M` tok):* **`LoopEngram_LP_1.0MB`** (`1.102 MB`, `1.6222` Val / `1.6364` Test) beats `ModernGPT+NorMuon` Int4-PTQ (`1.138 MB`, `1.6489` / `1.6662`) by **`-0.0267` Val / `-0.0298` Test**, beats `NorMuon` Int8 (`2.112 MB`) at **`1.92×` smaller size**, and beats `AdamW` (`3.662 MB`) at **`3.32×` smaller size**; **`DenseECSQ_LP_3.1MB`** (`2.916 MB`, `2.86 bpp`, `1.5553` / `1.5638`) beats `SOTA_XL` Int4-PTQ (`3.517 MB`) while **17% smaller** and matches `SOTA_XL` Int8 (`6.373 MB`) within `0.0078` Test BPB at **`2.19×` smaller size**.
+  - *Canonical Byte-Level `enwik8` (Full 5M Val / 5M Test):* **`enwik8_DenseECSQ_1.8MB`** (`1.697 MB`, `2.97 bpp`, **`1.9038` Val / `1.8810` Test**) crushes `ModernGPT+NorMuon` **Int4-PTQ at the exact same disk size** (`1.691 MB`) by **`-0.0816` Val / `-0.0804` Test**, and crushes `NorMuon` Int8 (`3.208 MB`, `1.89×` larger) by **`-0.0586` / `-0.0582`** while training **14% faster**.
+- **20-Way Zero-Strawman Optimizer Study:** Honestly documents early-vs-late crossover in Factored-Metric Polar (`FMP`/`MARS-FMP`: `-0.024` BPB @ `2.62M` tok across seeds, crossing behind `NorMuon` at `6.55M`), Zipfian tail-signal refutation of Tikhonov Wiener damping, and a BF16 seed-stability spike in Polar Express vs Jordan-NS `NorMuon`.
+
 ---
 
 ## Quick Verification
 
 ```bash
-# Run the complete independent verification & unit test suite (41 tests, ~12s on Apple Silicon)
+# Run the complete independent verification & unit test suite (44+ tests, ~13s on Apple Silicon)
 PYTHONPATH=.:zorn_blas python3 -m unittest discover -s tests -v
+
+# Run live Apple Silicon MLX micro_pareto tests (zero-SVD Wiener, ECSQ bit-exact reload, optimizer steps):
+micro_pareto/.venv/bin/python -m unittest tests/test_micro_pareto.py -v
 
 # Individual zero-float verification scripts:
 PYTHONPATH=. python3 rsi_discovery/verify_discoveries.py

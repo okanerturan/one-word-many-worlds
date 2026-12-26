@@ -1,0 +1,53 @@
+[
+  {
+    "curve": "Dense-ECSQ-LP",
+    "name": "DenseECSQ_LP_1.5MB_6Ld256",
+    "unique_params": 4067346,
+    "effective_params": 4067346,
+    "n_unique_layers": 6,
+    "n_eff_layers": 6,
+    "d_model": 256,
+    "total_artifact_bytes": 1515629,
+    "total_artifact_mb": 1.4454164505004883,
+    "bits_per_param_disk": 2.921860102386175,
+    "reloaded_val_bpb": 1.5899655214511073,
+    "reloaded_test_bpb": 1.599958905910247,
+    "quant_drop_bpb": 2.7665421264977397e-06,
+    "elapsed_s": 92.61172854108736,
+    "tok_per_s": 88455.31909455296
+  },
+  {
+    "curve": "Dense-ECSQ-LP",
+    "name": "DenseECSQ_LP_2.0MB_8Ld256",
+    "unique_params": 5248280,
+    "effective_params": 5248280,
+    "n_unique_layers": 8,
+    "n_eff_layers": 8,
+    "d_model": 256,
+    "total_artifact_bytes": 2062032,
+    "total_artifact_mb": 1.9665069580078125,
+    "bits_per_param_disk": 3.0972890165921028,
+    "reloaded_val_bpb": 1.5805345515185616,
+    "reloaded_test_bpb": 1.5895538733387393,
+    "quant_drop_bpb": 6.725081362013441e-06,
+    "elapsed_s": 130.74108537496068,
+    "tok_per_s": 62658.19177273649
+  },
+  {
+    "curve": "Dense-ECSQ-LP",
+    "name": "DenseECSQ_LP_3.1MB_6Ld384",
+    "unique_params": 8459922,
+    "effective_params": 8459922,
+    "n_unique_layers": 6,
+    "n_eff_layers": 6,
+    "d_model": 384,
+    "total_artifact_bytes": 3057851,
+    "total_artifact_mb": 2.916193962097168,
+    "bits_per_param_disk": 2.863146019549589,
+    "reloaded_val_bpb": 1.5552655104585917,
+    "reloaded_test_bpb": 1.5637910059165765,
+    "quant_drop_bpb": 1.3102419898380901e-05,
+    "elapsed_s": 158.88997625000775,
+    "tok_per_s": 51557.6891213715
+  }
+]

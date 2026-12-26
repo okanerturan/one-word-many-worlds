@@ -1,0 +1,11 @@
+{
+  "name": "enwik8",
+  "vocab_size": 256,
+  "train_tokens": 90000000,
+  "val_tokens": 5000000,
+  "val_bytes": 5000000,
+  "test_tokens": 5000000,
+  "test_bytes": 5000000,
+  "bytes_per_val_token": 1.0,
+  "bytes_per_test_token": 1.0
+}

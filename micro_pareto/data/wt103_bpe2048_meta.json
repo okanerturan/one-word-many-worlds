@@ -1,0 +1,13 @@
+{
+  "name": "wikitext103_bpe2048",
+  "vocab_size": 2048,
+  "tokenizer_bytes": 30102,
+  "train_tokens": 20803933,
+  "train_bytes": 60000477,
+  "val_tokens": 394485,
+  "val_bytes": 1144248,
+  "test_tokens": 447755,
+  "test_bytes": 1287656,
+  "bytes_per_val_token": 2.9006121905775886,
+  "bytes_per_test_token": 2.8758048486337393
+}

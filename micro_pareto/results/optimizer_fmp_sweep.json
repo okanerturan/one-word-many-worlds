@@ -1,0 +1,76 @@
+[
+  {
+    "name": "fmp_p20_lr030",
+    "kind": "fmp",
+    "lr": 0.004,
+    "matrix_lr": 0.03,
+    "kw": {
+      "fmp_power": 0.2
+    },
+    "val_bpb": 1.8215585728616854,
+    "val_loss": 3.6623367049477316,
+    "elapsed_s": 88.54509483301081
+  },
+  {
+    "name": "fmp_p25_lr030",
+    "kind": "fmp",
+    "lr": 0.004,
+    "matrix_lr": 0.03,
+    "kw": {
+      "fmp_power": 0.25
+    },
+    "val_bpb": 1.819564284696439,
+    "val_loss": 3.658327086560138,
+    "elapsed_s": 77.13270733400714
+  },
+  {
+    "name": "fmp_p35_lr030",
+    "kind": "fmp",
+    "lr": 0.004,
+    "matrix_lr": 0.03,
+    "kw": {
+      "fmp_power": 0.35
+    },
+    "val_bpb": 1.8189278977687386,
+    "val_loss": 3.657047598083298,
+    "elapsed_s": 79.58580724999774
+  },
+  {
+    "name": "fmp_p25_lr040",
+    "kind": "fmp",
+    "lr": 0.004,
+    "matrix_lr": 0.04,
+    "kw": {
+      "fmp_power": 0.25
+    },
+    "val_bpb": 1.8195861952665484,
+    "val_loss": 3.6583711388823272,
+    "elapsed_s": 73.77053287508897
+  },
+  {
+    "name": "mars_fmp_p25_lr030",
+    "kind": "mars_fmp",
+    "lr": 0.004,
+    "matrix_lr": 0.03,
+    "kw": {
+      "fmp_power": 0.25,
+      "mars_gamma": 0.025
+    },
+    "val_bpb": 1.8126133790200938,
+    "val_loss": 3.6443519350770233,
+    "elapsed_s": 113.50905749993399
+  },
+  {
+    "name": "mars_fmp_p25_lr040",
+    "kind": "mars_fmp",
+    "lr": 0.004,
+    "matrix_lr": 0.04,
+    "kw": {
+      "fmp_power": 0.25,
+      "mars_gamma": 0.025
+    },
+    "val_bpb": 1.8115268434705771,
+    "val_loss": 3.642167399765609,
+    "elapsed_s": 112.12926720804535
+  }
+]
